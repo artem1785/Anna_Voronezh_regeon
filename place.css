@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(170, 232, 127);
+    display: flex;
+    padding: 25px;
+    align-items: center;
+}
+
+li{
+    list-style: none;
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+ul{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+nav{
+    width: 80%;
+
+}
+
+.logo{
+    width: 40px;
+    height: 50px;
+}
+
+main{
+    background: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('images/zelen.jpg');
+    height: 120vh;
+    background-size: cover;
+    padding: 3%;
+}
+
+article{
+    color: aliceblue;
+}
+
+p{
+    font-style: italic;
+    color: DarkBlue;
+    font-size: large;
+    text-shadow: 
+        1px 1px 0 rgb(255, 255, 255),
+        -1px -1px 0 rgb(255, 253, 253),
+        1px -1px 0 rgb(255, 255, 255),
+        -1px 1px 0 rgb(255, 255, 255);
+    font-weight: bold;
+    text-decoration-style: wavy;
+}
+
+h1, h2{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.burger{
+    display: none;
+    flex-direction: column;
+    width: 30px;
+    height:22px ;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.burger span{
+    background-color: white;
+    height:2px ;
+}
+.burger.active span:nth-child(1){
+    transform: rotate(45deg) translateY(8px);
+}
+.burger.active span:nth-child(2){
+    display: none;
+}
+.burger.active span:nth-child(3){
+      transform: rotate(-45deg) translateY(-8px);
+}
+
+@media (max-width:768px) {
+    .textFnd{
+        padding: 15px;
+        font-size: 20px;
+    }
+}
+@media (max-width:548px) {
+    nav ul{
+        display: none;
+        flex-direction: column;
+    }
+
+nav ul.show{
+    display: flex;
+}
+a{
+    background-color: white;
+}
+h2{
+    font-size: 30px;
+}
+.filmingDiv ing{
+    height: 300px;
+    width: 400px;
+}
+.rr{
+    padding: 10px;
+    font-size: 25px;
+}
+.oneImg ing{
+    height: 460px;
+    width: 250px;
+}
+.burger{
+    display: flex;
+} 
+}
