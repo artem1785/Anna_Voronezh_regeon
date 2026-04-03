@@ -107,7 +107,7 @@ h1, h2{
     }
 
     main{
-        height: 0vh;
+        height: auto;
     }
 }
 @media (max-width:548px) {
